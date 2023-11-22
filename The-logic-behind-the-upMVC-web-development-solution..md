@@ -6,8 +6,7 @@ Welcome to the upMVC wiki!
 
 The reasoning behind upMVC is as follows:
 The Modular MVC, which is naturally evolved from HMVC with very little changes, is the system power. Modular MVC is built utilizing the HMVC architecture.
-To have order, you must employ powerful architectural models, not merely your soul's desires. Because the system must be comprehended
-Readers are users/developers.
+To have order, you must employ powerful architectural models, not merely your soul's desires. Because readers, users, and developers must understand the system.
 
 This is why we have so many frameworks that are difficult to grasp. They are not based on a solid architecture. They are usually made by home users, which is not a terrible thing, and they are locked in their codding habits, never interested in theory.
 They are similar to musicians who have little grasp of music theory yet can sing well. But it is their route, and you are not compelled to follow it.
