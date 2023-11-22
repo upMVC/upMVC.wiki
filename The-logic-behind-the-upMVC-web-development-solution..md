@@ -26,7 +26,7 @@ We now have common/bmvc - Base MVC - baseModel, baseView, and baseController in 
 
 This can be invoked or not in your module; it is not obligatory. They can assist you, for example, in eliminating certain typical repetitive tasks such as CRUD operations - see basemodel; if you just expand it in your model, you have ready-made - CRUD queries. If you want additional functionality, you may create your own queries in your module controller.
 
-Api may be created using tools such as We developed several models, views, and controllers in modules to demonstrate that there is no one method to utilize them, but that there is a governing RULE that governs them - MVC - model - who divides the queries, views, and logic.
+We developed several models, views, and controllers in modules to demonstrate that there is no one method to utilize them, but that there is a governing RULE that governs them - MVC - model - who divides the queries, views, and logic.
 
 Everything is coordinated by the controller, who sends data to the model, view, gets data, processes it, and then sends it to the web.
 
