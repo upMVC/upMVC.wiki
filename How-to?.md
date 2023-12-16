@@ -15,6 +15,19 @@ etc/Config.php
 
 etc/Database.php
 #
+#		
+## Add routes:
+
+
+1 - General Routes - > etc/Routes.php
+
+2 - Specific Routes(specific routing) - > modules/yourmodule/routes/Routes.php
+
+3 - Adding module routes in Modules Initialiser - > etc/InitMods.php 
+
+# 
+#
+
 #
 
 # Steps
@@ -43,16 +56,3 @@ Make your module in the MVC style (model, view, controller).
 #
 #
 BitsHost Team
-
-#		
-## Add routes:
-
-
-1 - General Routes - > etc/Routes.php
-
-2 - Specific Routes(specific routing) - > modules/yourmodule/routes/Routes.php
-
-3 - Adding module routes in Modules Initialiser - > etc/InitMods.php 
-
-# 
-#
