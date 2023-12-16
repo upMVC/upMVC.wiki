@@ -25,12 +25,11 @@ etc/Database.php
 
 3 - Adding module routes in Modules Initialiser - > etc/InitMods.php 
 
-# 
 #
-
 #
 
 # Steps
+#
  - Make your module in the MVC style (model, view, controller).
  - You may or may not wish to utilize BASE MODEL, BASE VIEW and BASE CONTROLLER from the common/bmvc subdirectory.
  - Make a distinctive namespace for each module
@@ -44,6 +43,7 @@ etc/Database.php
 
 #
 #
+
 # The Names Convention
 #
 ## Considering recommendations:
