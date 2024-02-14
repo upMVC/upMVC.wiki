@@ -31,7 +31,7 @@ Note:
 A friendly URL is a short and simple web address that redirects to a longer web address. Friendly URLs are called Aliases in Sitecore.
 #
 We achieve this by combining some .htacces rules with module routes.
-Check modules/test/routes/TestRoutes.php and the.htaccess file - you will notice the rules established in the.htaccess file for these specific routes - you may build as many as you like.
+Check modules/test/routes/TestRoutes.php and the .htaccess file - you will notice the rules established in the.htaccess file for these specific routes - you may build as many as you like.
 #
 <img width="482" alt="Screenshot 2024-02-14 141414" src="https://github.com/upMVC/upMVC/assets/23263143/7494c92d-5fb8-4246-9e1a-12cd08edf21c">
 #
