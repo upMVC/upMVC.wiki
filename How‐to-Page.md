@@ -11,9 +11,9 @@
 
 # or
 
-#### composer create-project bitshost/upmvc:dev-main demo yourFolderNameHere
+#### composer create-project bitshost/upmvc:dev-main yourFolderNameHere
 #### or
-#### composer create-project bitshost/upmvc:dev-master demo yourFolderNameHere
+#### composer create-project bitshost/upmvc:dev-master yourFolderNameHere
 #
 
 ## Settings:
