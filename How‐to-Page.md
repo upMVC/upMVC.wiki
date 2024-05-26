@@ -1,12 +1,19 @@
 
 # Install: 
+# (since there is no release yet)
 
 
-#### composer require bitshost/upmvc
-
+#### composer require bitshost/upmvc:dev-main
 #### or
+#### composer require bitshost/upmvc:dev-master
 
-#### composer create-project --prefer-dist --stability=dev bitshost/upmvc yourfolder
+### (NOTE: When utilizing upMVC as a library, you need place index.php or its content in the folder/file where you wish to utilize it, as well as add .htaccess rules in your .htaccess or copy/paste rules)
+
+# or
+
+#### composer create-project bitshost/upmvc:dev-main demo yourFolderNameHere
+#### or
+#### composer create-project bitshost/upmvc:dev-master demo yourFolderNameHere
 #
 
 ## Settings:
