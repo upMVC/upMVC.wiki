@@ -1,30 +1,38 @@
 Welcome to the upMVC wiki!
 
+# Use cases:
+#### You can use the system as a standalone, as a library, as a library in the standalone version where it can be a module, you can also use it as a standalone in the standalone version /shop /blog /app /anything else - in this way, you split your app into multiple apps(shop, blog, app, anything else as separate instances of upMVC) each with their modules connected to the same or different endpoints.
 
 # Install: 
 # (since there is no release yet)
 
+## Install as a library.
+
 
 #### composer require bitshost/upmvc:dev-main
-#### or
-#### composer require bitshost/upmvc:dev-master
+#### (composer require bitshost/upmvc:dev-master - not available)
 
-### (NOTE: When utilizing upMVC as a library, you need place index.php or its content in the folder/file where you wish to utilize it, as well as add .htaccess rules in your .htaccess or copy/paste rules)
+ (NOTE: When utilizing upMVC as a library, you need place index.php or its content in the folder/file where you wish to utilize it, as well as add .htaccess rules in your .htaccess or copy/paste rules and edit config files /vendor/upmvc/.. -> /etc/Config.php, /etc/ConfigDatabase.php, /modules/mail/MailController.php )
 
-# or
+## or
+
+## Install as a project.
 
 #### composer create-project bitshost/upmvc:dev-main yourFolderNameHere
-#### or
-#### composer create-project bitshost/upmvc:dev-master yourFolderNameHere
-#
+#### (composer create-project bitshost/upmvc:dev-master yourFolderNameHere - not available)
+#### or - current directory(include point(.))
+#### composer create-project bitshost/upmvc:dev-main .
 
 
 ## Settings:
 
 		
-etc/Config.php 
+/etc/Config.php
 
-etc/Database.php
+/etc/ConfigDatabase.php
+
+/modules/mail/MailController.php
+
 #
 		
 ## Add routes:
@@ -67,7 +75,7 @@ In the same file, modules/test/routes/Routes.php, you will see for demonstration
 
 # Steps
 #
- - Edit /etc/Config.php, /etc/Database.php, /modules/mail/MailController.php with your data.
+ - Edit /etc/Config.php, /etc/ConfigDatabase.php, /modules/mail/MailController.php with your data.
  - Make your module in the MVC style (model, view, controller).
  - You may or may not wish to utilize BASE MODEL, BASE VIEW and BASE CONTROLLER from the common/bmvc subdirectory.
  - BaseModel contains all of the data required for CRUD OPERATIONS; simply expand it in your module model and you have a CRUD ready-made module; see example module modules/user.
@@ -87,7 +95,7 @@ In the same file, modules/test/routes/Routes.php, you will see for demonstration
 # The Names Convention
 #
 ## Considering recommendations:
- - Model, View, Controller - will be called by using module name in their name. For example, module name = books:
+ - Model, View, Controller - will be called without using module name in their name. For example, module name = books:
  - Model.php - class Model; View.php - class View; Controller.php - class Controller;
  - and make a distinctive namespace for each module - namespace ModuleName - e.g. Books;
  - Your module routes should be kept under modules/yourModule/routes - file Routes.php: 
